@@ -1,0 +1,2 @@
+
+alert('Add Food page')

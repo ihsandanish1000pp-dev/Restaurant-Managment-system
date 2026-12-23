@@ -1,0 +1,2 @@
+
+alert('Log out page ')

@@ -1,0 +1,150 @@
+
+
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Sidebar Styling */
+.col-md-2.bg-dark {
+    background-color: hsl(221, 39%, 14%) !important;
+}
+
+.col-md-2 h4 {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-link {
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+.nav-link:hover {
+    background-color: #34425c;
+    color: #ffffff !important;
+    transform: translateX(5px);
+}
+
+
+/* Active Sidebar Link */
+.nav-link[href="dashboard.html"] {
+    background-color: #0d6efd;
+    color: #ffffff !important;
+}
+
+
+/* Main Content */
+.col-md-10 {
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+
+/* Navbar */
+.navbar {
+    border-radius: 12px !important;
+}
+
+.navbar h4 {
+    font-weight: 700;
+    color: #172033;
+}
+
+
+/* Dashboard Heading */
+h3 {
+    color: #172033;
+    font-weight: 700;
+}
+
+.text-muted {
+    font-size: 14px;
+}
+
+
+/* Statistics Cards */
+.card {
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10) !important;
+}
+
+.card h6 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card h3 {
+    margin-top: 12px;
+    font-size: 27px;
+}
+
+
+/* Recent Orders Card */
+.card-header {
+    border-bottom: 1px solid #eeeeee;
+}
+
+.card-header h5 {
+    color: #172033;
+    font-weight: 700;
+}
+
+
+/* Table Styling */
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    padding: 14px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 13px;
+    font-size: 14px;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5ff;
+}
+
+
+/* Responsive Styling */
+@media (max-width: 767px) {
+
+    .col-md-2.bg-dark {
+        min-height: auto !important;
+    }
+
+    .col-md-10 {
+        padding: 15px !important;
+    }
+
+    .navbar {
+        padding: 12px !important;
+    }
+
+    .card h3 {
+        font-size: 22px;
+    }
+
+}

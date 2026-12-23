@@ -1,0 +1,2 @@
+
+alert('Payment page ')
