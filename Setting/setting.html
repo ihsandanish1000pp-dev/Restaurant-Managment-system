@@ -9,9 +9,34 @@
     <link rel="stylesheet" href="setting.css">
 </head>
 <body>
-        <h1>Settings Page</h1>
+        <!-- <h1>Settings Page</h1> -->
+
+<h1>Restaurant Settings</h1>
+
+<div class="settings-container">
+    <h2>Restaurant Information</h2>
+
+    <form id="settingForm">
+
+        <label for="restaurantName">Restaurant Name</label>
+        <input type="text" id="restaurantName" placeholder="Enter restaurant name" required>
+
+        <label for="restaurantPhone">Restaurant Phone</label>
+        <input type="tel" id="restaurantPhone" placeholder="Enter phone number" required>
+
+        <label for="restaurantEmail">Restaurant Email</label>
+        <input type="email" id="restaurantEmail" placeholder="Enter email" required>
+
+        <label for="restaurantAddress">Restaurant Address</label>
+        <textarea id="restaurantAddress" placeholder="Enter restaurant address" required></textarea>
+
+        <button type="submit">Save Settings</button>
+
+    </form>
+</div>
 
 
+         
    <script src="setting.js"></script>     
 </body>
 </html>
