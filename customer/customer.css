@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    padding: 30px;
+    color: #333;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+h3 {
+    margin: 25px 0 15px;
+    color: #334155;
+}
+
+/* Customer Card */
+
+.customer-card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #2563eb;
+}
+
+.customer-card h3 {
+    margin: 0 0 15px;
+    font-size: 16px;
+}
+
+.customer-card h2 {
+    margin: 0;
+    font-size: 30px;
+    color: #2563eb;
+}
+
+/* Customer Form */
+
+#customerForm {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+#customerForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+#customerForm input:focus {
+    border-color: #2563eb;
+}
+
+#customerForm button {
+    background: #2563eb;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#customerForm button:hover {
+    background: #1d4ed8;
+}
+
+/* Customers Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+th {
+    background: #1e293b;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    #customerForm {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-card {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+

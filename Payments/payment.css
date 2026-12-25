@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    padding: 30px;
+    color: #333;
+}
+
+h2 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin: 25px 0 15px;
+    color: #334155;
+}
+
+.payment-card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.payment-card h3 {
+    margin: 0 0 15px;
+    font-size: 16px;
+}
+
+.payment-card h2 {
+    color: #2563eb;
+    margin: 0;
+    font-size: 30px;
+}
+
+#paymentForm {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+#paymentForm input,
+#paymentForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+}
+
+#paymentForm input:focus,
+#paymentForm select:focus {
+    border-color: #2563eb;
+}
+
+#paymentForm button {
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#paymentForm button:hover {
+    background: #1d4ed8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    #paymentForm {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-card {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+

@@ -4,13 +4,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reports</title>
+    <title>Restaurant Reports</title>
     <link rel="stylesheet" href="reports.css">
 </head>
 <body>
-        <h1>Reports page</h1>
 
+    <h1>Restaurant Reports</h1>
+    <p>Restaurant performance overview</p>
 
-        <script src="reports.js"></script>
+    <!-- Report Cards -->
+    <div class="reports-container">
+
+        <div class="report-card">
+            <h3>Total Orders</h3>
+            <h2 id="totalOrders">0</h2>
+        </div>
+
+        <div class="report-card">
+            <h3>Total Revenue</h3>
+            <h2 id="totalRevenue">0</h2>
+        </div>
+
+        <div class="report-card">
+            <h3>Total Customers</h3>
+            <h2 id="totalCustomers">0</h2>
+        </div>
+
+        <div class="report-card">
+            <h3>Total Food Items</h3>
+            <h2 id="totalFoodItems">0</h2>
+        </div>
+
+        <div class="report-card">
+            <h3>Pending Orders</h3>
+            <h2 id="pendingOrders">0</h2>
+        </div>
+
+        <div class="report-card">
+            <h3>Completed Orders</h3>
+            <h2 id="completedOrders">0</h2>
+        </div>
+
+    </div>
+
+    <!-- Recent Orders -->
+    <h2 class="table-heading">Recent Orders Report</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Customer Name</th>
+                <th>Food Item</th>
+                <th>Quantity</th>
+                <th>Total Price</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="reportsBody"></tbody>
+    </table>
+
+    <script src="reports.js"></script>
+
 </body>
 </html>
+

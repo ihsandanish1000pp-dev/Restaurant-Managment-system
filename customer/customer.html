@@ -1,18 +1,59 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="">
+    <title>Customer Management</title>
     <link rel="stylesheet" href="customer.css">
 </head>
 <body>
-       <h4>Customer page</h4>
 
+    <h2>Customer Management</h2>
 
-       
-       <script src="customer.js"></script>
+    <div class="customer-card">
+        <h3>Total Customers</h3>
+        <h2 id="totalCustomers">0</h2>
+    </div>
+
+    <h3>Add New Customer</h3>
+
+    <form id="customerForm">
+
+        <input type="text" id="customerName"
+            placeholder="Customer Name" required>
+
+        <input type="tel" id="customerPhone"
+            placeholder="Phone Number" required>
+
+        <input type="email" id="customerEmail"
+            placeholder="Email Address">
+
+        <input type="text" id="customerAddress"
+            placeholder="Customer Address">
+
+        <button type="submit">Add Customer</button>
+
+    </form>
+
+    <h3>Customers List</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+
+        <tbody id="customersBody"></tbody>
+    </table>
+
+    <script src="customer.js"></script>
 </body>
 </html>
+

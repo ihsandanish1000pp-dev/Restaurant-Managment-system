@@ -1,15 +1,75 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Payment Management</title>
     <link rel="stylesheet" href="payment.css">
 </head>
 <body>
-       <h1>Payment Page</h1>
 
-       <script src="payment.js"></script>
+    <h2>Payment Management</h2>
+
+    <!-- Total Payments -->
+    <div class="payment-card">
+        <h3>Total Payments</h3>
+        <h2 id="totalPayments">0</h2>
+    </div>
+
+    <!-- Payment Form -->
+    <h3>Add New Payment</h3>
+
+    <form id="paymentForm">
+
+        <input type="text" id="customerName"
+            placeholder="Customer Name" required>
+
+        <input type="text" id="orderId"
+            placeholder="Order ID" required>
+
+        <input type="number" id="paymentAmount"
+            placeholder="Payment Amount" required>
+
+        <select id="paymentMethod" required>
+            <option value="">Select Payment Method</option>
+            <option value="Cash">Cash</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="JazzCash">JazzCash</option>
+            <option value="EasyPaisa">EasyPaisa</option>
+        </select>
+
+        <select id="paymentStatus" required>
+            <option value="">Select Payment Status</option>
+            <option value="Paid">Paid</option>
+            <option value="Pending">Pending</option>
+        </select>
+
+        <button type="submit">Add Payment</button>
+
+    </form>
+
+    <!-- Payments Table -->
+    <h3>Payments List</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Customer Name</th>
+                <th>Order ID</th>
+                <th>Amount</th>
+                <th>Payment Method</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="paymentsBody"></tbody>
+    </table>
+
+    <script src="payment.js"></script>
+
 </body>
 </html>
+
